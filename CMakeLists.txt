@@ -84,3 +84,6 @@ add_custom_command(
 target_link_libraries(guess PRIVATE Qt6::Widgets Qt6::Multimedia)
 add_definitions(-DQT_USE_UTF8_CONVERSION)
 # set(CMAKE_CXX_FLAGS "${CMAKE_CXX_FLAGS} -fexec-charset=UTF-8")
+
+enable_testing()
+add_subdirectory(tests)
